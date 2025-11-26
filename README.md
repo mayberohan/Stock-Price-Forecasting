@@ -29,19 +29,3 @@ The project handles the entire pipeline from data acquisition (using Yahoo Finan
   - `scikit-learn` (Preprocessing & Metrics)
   - `tensorflow` / `keras` (Deep Learning Models)
 
-## 📂 Project Structure
-
-```bash
-Stock-Price-Forecasting/
-├── data/                   # Dataset storage (if CSVs are used)
-├── models/                 # Saved model files (.h5, .pkl)
-├── notebooks/              # Jupyter Notebooks for experimentation
-│   └── exploration.ipynb
-├── src/                    # Source code
-│   ├── data_loader.py      # Script to fetch and clean data
-│   ├── model.py            # Model architecture definition
-│   └── train.py            # Training loop
-├── main.py                 # Main entry point for the application
-├── requirements.txt        # List of dependencies
-├── README.md               # Project documentation
-└── .gitignore              # Files to ignore (e.g., __pycache__)
